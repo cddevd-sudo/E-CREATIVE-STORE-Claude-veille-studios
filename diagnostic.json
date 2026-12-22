@@ -1,0 +1,354 @@
+[
+ {
+  "studio": "Mikros Animation",
+  "url": "https://www.mikrosanimation.com/en/people-and-culture/careers/",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "L’Atelier Animation",
+  "url": "https://latelieranimation.com/career/",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "Reel FX",
+  "url": "https://jobs.reelfx.com/",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "Sphere Animation",
+  "url": "https://sphere-media.com/carrieres/",
+  "ats": null,
+  "id": null,
+  "verdict": "HTML?",
+  "detail": "6 liens d'animation visibles"
+ },
+ {
+  "studio": "Digital Dimension",
+  "url": "https://digitaldimension.com/careers",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "Cinesite",
+  "url": "https://cinesite.com/carrieres/?lang=fr",
+  "ats": null,
+  "id": null,
+  "verdict": "HTML?",
+  "detail": "3 liens d'animation visibles"
+ },
+ {
+  "studio": "Framestore",
+  "url": "https://www.framestore.com/fr/carrieres",
+  "ats": "recruitee",
+  "id": "framestore",
+  "verdict": "PRÊT",
+  "detail": "25 offres, 1 en animation",
+  "suggestion": {
+   "type": "recruitee",
+   "id": "framestore",
+   "enabled": true
+  }
+ },
+ {
+  "studio": "Squeeze Studio Animation",
+  "url": "https://squeezestudio.recruitee.com/",
+  "ats": "recruitee",
+  "id": "squeezestudio",
+  "verdict": "PRÊT",
+  "detail": "6 offres, 0 en animation",
+  "suggestion": {
+   "type": "recruitee",
+   "id": "squeezestudio",
+   "enabled": true
+  }
+ },
+ {
+  "studio": "Mathematic Studios",
+  "url": "https://mathematic.tv/contact/careers/",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "Frima Studio",
+  "url": "https://frimastudio.com/carrieres/",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "Rodeo FX",
+  "url": "https://careers.smartrecruiters.com/Rodeofx",
+  "ats": "smartrecruiters",
+  "id": "Rodeofx",
+  "verdict": "PRÊT",
+  "detail": "50 offres, 5 en animation",
+  "suggestion": {
+   "type": "smartrecruiters",
+   "id": "Rodeofx",
+   "enabled": true
+  }
+ },
+ {
+  "studio": "DNEG",
+  "url": "https://www.dneg.com/join-us/open-positions",
+  "ats": null,
+  "id": null,
+  "verdict": "HTML?",
+  "detail": "1 liens d'animation visibles"
+ },
+ {
+  "studio": "BUF",
+  "url": "https://buf.com/jobs/",
+  "ats": null,
+  "id": null,
+  "verdict": "HTML?",
+  "detail": "1 liens d'animation visibles"
+ },
+ {
+  "studio": "Alchemy 24",
+  "url": "https://www.alchemy24.com/en/jobs",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "FOLKS VFX",
+  "url": "https://careers.folksvfx.com/?locale=fr_CA",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "Hybride Ubisoft",
+  "url": "https://hybride.com/fr/",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "Outpost VFX",
+  "url": "https://www.outpost-vfx.com/careers/",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "Raynault VFX",
+  "url": "https://www.raynault.com/careers",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "Mikros Image Canada",
+  "url": "https://www.mikrosanimation.com/en/people-and-culture/careers/",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "Ubisoft Montréal",
+  "url": "https://www.ubisoft.com/fr-fr/company/careers/search",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "Behaviour Interactive",
+  "url": "https://jobs.lever.co/bhvr",
+  "ats": "lever",
+  "id": "bhvr",
+  "verdict": "PRÊT",
+  "detail": "14 offres, 0 en animation",
+  "suggestion": {
+   "type": "lever",
+   "id": "bhvr",
+   "enabled": true
+  }
+ },
+ {
+  "studio": "Eidos Montréal",
+  "url": "https://www.eidosmontreal.com/fr/carrieres/",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "Electronic Arts Montréal",
+  "url": "https://www.ea.com/careers",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "Motive Studio",
+  "url": "https://www.ea.com/fr-ca/ea-studios/motive/careers",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "WB Games Montréal",
+  "url": "https://warnerbrosgames.com/careers",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "Gameloft Montréal",
+  "url": "https://www.fr.gameloft.com/jobs",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "Gearbox Montréal",
+  "url": "https://2k.com/studios/gearbox/careers/",
+  "verdict": "ERREUR",
+  "detail": "HTTP Error 403: Forbidden"
+ },
+ {
+  "studio": "Compulsion Games",
+  "url": "https://compulsiongames.com/",
+  "ats": "bamboohr",
+  "id": "compulsiongames",
+  "verdict": "ADAPTATEUR",
+  "detail": "système bamboohr non pris en charge"
+ },
+ {
+  "studio": "Ludia",
+  "url": "https://www.ludia.com/open-positions",
+  "ats": "bamboohr",
+  "id": "ludia",
+  "verdict": "ADAPTATEUR",
+  "detail": "système bamboohr non pris en charge"
+ },
+ {
+  "studio": "Keywords Studios",
+  "url": "https://www.keywordsstudios.com/en/careers/",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "Red Barrels",
+  "url": "https://redbarrelsgames.com/fr/carrieres/",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "Thunder Lotus Games",
+  "url": "https://thunderlotusgames.com/fr/carrieres/",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "Panache Digital Games",
+  "url": "https://panachedigitalgames.com/carrieres/",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "Ubisoft Québec",
+  "url": "https://www.ubisoft.com/fr-fr/company/careers/search",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "Beenox",
+  "url": "https://careers.beenox.com/ca/fr",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "Sabotage Studio",
+  "url": "https://sabotagestudio.com/fr/emplois/",
+  "verdict": "ERREUR",
+  "detail": "HTTP Error 403: Forbidden"
+ },
+ {
+  "studio": "Yellow Brick Games",
+  "url": "https://yellowbrickgames.ca/fr/emplois/",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "Nine Dots Studio",
+  "url": "https://www.ninedotsstudio.com/fr/careers",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "BKOM Studios",
+  "url": "https://jobs.bkom.com/jobs/carrieres",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "Larian Studios",
+  "url": "https://quebec.larian.com/fr/careers",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "Ubisoft Sherbrooke",
+  "url": "https://www.ubisoft.com/fr-fr/company/careers/search",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ },
+ {
+  "studio": "Ubisoft Saguenay",
+  "url": "https://www.ubisoft.com/fr-fr/company/careers/search",
+  "ats": null,
+  "id": null,
+  "verdict": "JAVASCRIPT",
+  "detail": "page chargée par JavaScript ou système inconnu"
+ }
+]
