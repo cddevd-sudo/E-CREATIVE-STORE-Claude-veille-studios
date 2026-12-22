@@ -1,0 +1,18 @@
+name: diagnostic
+on: workflow_dispatch
+permissions: {contents: write}
+concurrency: veille
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python diagnose.py
+      - run: cat diagnostic.md >> "$GITHUB_STEP_SUMMARY"
+      - run: |
+          git config user.name veille-bot
+          git config user.email veille-bot@users.noreply.github.com
+          git add diagnostic.json diagnostic.md
+          git commit -m "diagnostic" && git pull --rebase && git push
