@@ -40,6 +40,10 @@ def fetch_jobs(s):
     if t == "workable":
         j = json.loads(get(f"https://apply.workable.com/api/v1/widget/accounts/{s['id']}"))
         return [(o["title"], o.get("city", ""), o["url"]) for o in j["jobs"]]
+    if t == "bamboohr":
+        j = json.loads(get(f"https://{s['id']}.bamboohr.com/careers/list", headers={"Accept": "application/json"}))
+        return [(o["jobOpeningName"], ", ".join(x for x in ((o.get("location") or {}).get("city"), (o.get("location") or {}).get("state")) if x),
+                 f"https://{s['id']}.bamboohr.com/careers/{o['id']}") for o in j.get("result", [])]
     if t == "html" and s.get("url"):  # pages statiques uniquement
         page, out = get(s["url"]), []
         for href, label in re.findall(r'<a [^>]*href="([^"]+)"[^>]*>(.*?)</a>', page, re.S):

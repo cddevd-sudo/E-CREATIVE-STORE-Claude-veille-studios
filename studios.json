@@ -122,11 +122,12 @@
     "vfx"
    ],
    "region": "Montréal",
-   "type": "html",
+   "type": "recruitee",
    "url": "",
    "careers": "https://www.framestore.com/fr/carrieres",
-   "enabled": false,
-   "news": true
+   "enabled": true,
+   "news": true,
+   "id": "framestore"
   },
   {
    "name": "Squeeze Studio Animation",
@@ -826,11 +827,12 @@
     "jeu"
    ],
    "region": "Montréal",
-   "type": "html",
+   "type": "bamboohr",
    "url": "",
    "careers": "https://compulsiongames.com/",
-   "enabled": false,
-   "news": true
+   "enabled": true,
+   "news": true,
+   "id": "compulsiongames"
   },
   {
    "name": "Invoke Studios",
@@ -862,11 +864,12 @@
     "jeu"
    ],
    "region": "Montréal",
-   "type": "html",
+   "type": "bamboohr",
    "url": "",
    "careers": "https://www.ludia.com/open-positions",
-   "enabled": false,
-   "news": true
+   "enabled": true,
+   "news": true,
+   "id": "ludia"
   },
   {
    "name": "Keywords Studios",
