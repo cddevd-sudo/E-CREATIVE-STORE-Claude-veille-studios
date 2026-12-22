@@ -10,7 +10,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "https://careers.smartrecruiters.com/Rodeofx",
+   "careers": "https://www.mikrosanimation.com/en/people-and-culture/careers/",
    "enabled": false,
    "news": true,
    "note": "Même tableau que Rodeo FX : déjà couvert"
@@ -23,7 +23,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://latelieranimation.com/career/",
    "enabled": false,
    "news": true
   },
@@ -36,7 +36,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://jobs.reelfx.com/",
    "enabled": false,
    "news": true
   },
@@ -50,7 +50,8 @@
    "url": "",
    "careers": "",
    "enabled": false,
-   "news": true
+   "news": true,
+   "note": "Recrutement par courriel : Candidatures à job@spirit-prod.com (information de recrutement publiée par le studio)."
   },
   {
    "name": "Artifex Animation Studios",
@@ -72,7 +73,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://sphere-media.com/carrieres/",
    "enabled": false,
    "news": true
   },
@@ -97,7 +98,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://digitaldimension.com/careers",
    "enabled": false,
    "news": true
   },
@@ -110,7 +111,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://cinesite.com/carrieres/?lang=fr",
    "enabled": false,
    "news": true
   },
@@ -123,7 +124,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://www.framestore.com/fr/carrieres",
    "enabled": false,
    "news": true
   },
@@ -133,11 +134,12 @@
     "animation"
    ],
    "region": "Montréal",
-   "type": "html",
+   "type": "recruitee",
    "url": "",
-   "careers": "",
-   "enabled": false,
-   "news": true
+   "careers": "https://squeezestudio.recruitee.com/",
+   "enabled": true,
+   "news": true,
+   "id": "squeezestudio"
   },
   {
    "name": "Productions Toondraw",
@@ -293,7 +295,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://mathematic.tv/contact/careers/",
    "enabled": false,
    "news": true
   },
@@ -378,7 +380,7 @@
    "region": "Capitale-Nationale",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://frimastudio.com/carrieres/",
    "enabled": false,
    "news": true
   },
@@ -559,7 +561,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://www.dneg.com/join-us/open-positions",
    "enabled": false,
    "news": true
   },
@@ -571,7 +573,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://buf.com/jobs/",
    "enabled": false,
    "news": true
   },
@@ -583,7 +585,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://www.alchemy24.com/en/jobs",
    "enabled": false,
    "news": true
   },
@@ -595,7 +597,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://careers.folksvfx.com/?locale=fr_CA",
    "enabled": false,
    "news": true
   },
@@ -631,7 +633,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://hybride.com/fr/",
    "enabled": false,
    "news": true
   },
@@ -643,7 +645,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://www.outpost-vfx.com/careers/",
    "enabled": false,
    "news": true
   },
@@ -655,7 +657,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://www.raynault.com/careers",
    "enabled": false,
    "news": true
   },
@@ -679,7 +681,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://www.mikrosanimation.com/en/people-and-culture/careers/",
    "enabled": false,
    "news": true
   },
@@ -703,7 +705,7 @@
    "region": "Montréal",
    "type": "custom",
    "url": "",
-   "careers": "https://www.ubisoft.com/en-us/company/careers/search",
+   "careers": "https://www.ubisoft.com/fr-fr/company/careers/search",
    "enabled": false,
    "news": true,
    "note": "Site maison (JavaScript) : adaptateur à ajouter"
@@ -729,7 +731,7 @@
    "region": "Montréal",
    "type": "dayforce",
    "url": "",
-   "careers": "https://can242.dayforcehcm.com/CandidatePortal/en-CA/eic",
+   "careers": "https://www.eidosmontreal.com/fr/carrieres/",
    "enabled": false,
    "news": true,
    "note": "Portail Dayforce (JavaScript) : adaptateur à ajouter"
@@ -742,7 +744,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://www.ea.com/careers",
    "enabled": false,
    "news": true
   },
@@ -754,7 +756,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://www.ea.com/fr-ca/ea-studios/motive/careers",
    "enabled": false,
    "news": true
   },
@@ -778,7 +780,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://warnerbrosgames.com/careers",
    "enabled": false,
    "news": true
   },
@@ -790,7 +792,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://www.fr.gameloft.com/jobs",
    "enabled": false,
    "news": true
   },
@@ -802,7 +804,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://2k.com/studios/gearbox/careers/",
    "enabled": false,
    "news": true
   },
@@ -826,7 +828,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://compulsiongames.com/",
    "enabled": false,
    "news": true
   },
@@ -862,7 +864,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://www.ludia.com/open-positions",
    "enabled": false,
    "news": true
   },
@@ -874,7 +876,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://www.keywordsstudios.com/en/careers/",
    "enabled": false,
    "news": false
   },
@@ -886,7 +888,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://redbarrelsgames.com/fr/carrieres/",
    "enabled": false,
    "news": false
   },
@@ -898,7 +900,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://thunderlotusgames.com/fr/carrieres/",
    "enabled": false,
    "news": false
   },
@@ -922,7 +924,7 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://panachedigitalgames.com/carrieres/",
    "enabled": false,
    "news": false
   },
@@ -1546,7 +1548,7 @@
    "region": "Capitale-Nationale",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://www.ubisoft.com/fr-fr/company/careers/search",
    "enabled": false,
    "news": true
   },
@@ -1558,7 +1560,7 @@
    "region": "Capitale-Nationale",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://careers.beenox.com/ca/fr",
    "enabled": false,
    "news": true
   },
@@ -1582,7 +1584,7 @@
    "region": "Capitale-Nationale",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://sabotagestudio.com/fr/emplois/",
    "enabled": false,
    "news": false
   },
@@ -1594,7 +1596,7 @@
    "region": "Capitale-Nationale",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://yellowbrickgames.ca/fr/emplois/",
    "enabled": false,
    "news": false
   },
@@ -1606,7 +1608,7 @@
    "region": "Capitale-Nationale",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://www.ninedotsstudio.com/fr/careers",
    "enabled": false,
    "news": false
   },
@@ -1618,7 +1620,7 @@
    "region": "Capitale-Nationale",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://jobs.bkom.com/jobs/carrieres",
    "enabled": false,
    "news": false
   },
@@ -1642,7 +1644,7 @@
    "region": "Capitale-Nationale",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://quebec.larian.com/fr/careers",
    "enabled": false,
    "news": false
   },
@@ -1882,7 +1884,7 @@
    "region": "Estrie",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://www.ubisoft.com/fr-fr/company/careers/search",
    "enabled": false,
    "news": false
   },
@@ -1894,7 +1896,7 @@
    "region": "Saguenay–Lac-Saint-Jean",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://www.ubisoft.com/fr-fr/company/careers/search",
    "enabled": false,
    "news": false
   },
@@ -2065,6 +2067,110 @@
    "careers": "",
    "enabled": false,
    "news": false
+  },
+  {
+   "name": "MPC",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false,
+   "note": "Statut de l'entreprise à vérifier (historique)"
+  },
+  {
+   "name": "Technicolor",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false,
+   "note": "Statut de l'entreprise à vérifier (historique)"
+  },
+  {
+   "name": "MELS Studios",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false,
+   "note": "Statut de l'entreprise à vérifier (historique)"
+  },
+  {
+   "name": "Silent Partners Studio",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false,
+   "note": "Statut de l'entreprise à vérifier (historique)"
+  },
+  {
+   "name": "Take Off Studios",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false,
+   "note": "Statut de l'entreprise à vérifier (historique)"
+  },
+  {
+   "name": "4U2C",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false,
+   "note": "Statut de l'entreprise à vérifier (historique)"
+  },
+  {
+   "name": "nGenious Studio",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false,
+   "note": "Statut de l'entreprise à vérifier (historique)"
+  },
+  {
+   "name": "Les Productions Donald Charest",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false,
+   "note": "Statut de l'entreprise à vérifier (historique)"
   }
  ],
  "locations_include": "montr|qu[ée]bec|\\bqc\\b|saguenay|sherbrooke|laval|canada|remote|télétravail"
