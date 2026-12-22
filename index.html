@@ -1,0 +1,56 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Veille studios — animation 3D</title>
+<style>
+:root{--bg:#e8edf1;--ink:#16222c;--mute:#5b6b78;--line:#c3ced7;--acc:#1f43c8;--card:#f6f8fa}
+@media (prefers-color-scheme:dark){:root{--bg:#141b22;--ink:#e6edf2;--mute:#8fa1af;--line:#2b3946;--acc:#7c9cff;--card:#1b242d}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:860px;margin:0 auto;padding:32px 20px 64px}
+h1{font:700 2rem/1.15 Georgia,serif;margin:0 0 4px}h2{font:700 1.2rem Georgia,serif;margin:40px 0 8px}
+.sub{color:var(--mute);margin:0 0 24px}
+.row{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:14px 0;border-top:1px solid var(--line)}
+.row a{color:var(--ink);font-weight:600;text-decoration:none}.row a:hover,.row a:focus-visible{color:var(--acc);text-decoration:underline}
+.meta{color:var(--mute);font-size:.9rem}.new{background:var(--acc);color:var(--bg);font-size:.75rem;padding:1px 7px;border-radius:3px;margin-left:8px}
+.empty{padding:16px;background:var(--card);border-left:3px solid var(--acc)}
+summary{cursor:pointer;font-weight:600;padding:10px 0}select{font:inherit;background:var(--card);color:var(--ink);border:1px solid var(--line);padding:6px 10px;margin-bottom:8px}
+</style></head><body><main>
+<h1>Offres en animation 3D</h1>
+<p class="sub">Studios du Québec. Mise à jour toutes les 5 minutes.</p>
+<select id="f" aria-label="Filtrer par studio"><option value="">Tous les studios</option></select>
+<div id="jobs"></div>
+<h2>Projets en cours et en préparation</h2>
+<p class="sub">Actualités récentes sur chaque studio (mise à jour toutes les 6 heures).</p>
+<div id="news"></div>
+<h2>Studios suivis</h2>
+<div id="studios"></div>
+<script>
+const $=s=>document.querySelector(s);
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const link=(href,txt)=>{const a=el('a',0,txt);a.href=href;a.target='_blank';a.rel='noopener';return a};
+const day=d=>new Date(d).toLocaleDateString('fr-CA',{day:'numeric',month:'long',year:'numeric'});
+Promise.all([fetch('jobs.json').then(r=>r.json()),fetch('news.json').then(r=>r.json())]).then(([jobs,news])=>{
+ const studios=[...new Set(jobs.map(j=>j.studio))];
+ studios.forEach(s=>{const o=el('option',0,s);o.value=s;$('#f').append(o)});
+ const draw=()=>{const v=$('#f').value,box=$('#jobs');box.replaceChildren();
+  const list=jobs.filter(j=>!v||j.studio===v);
+  if(!list.length)box.append(el('p','empty','Aucune offre en animation 3D pour le moment. Les nouvelles offres apparaîtront ici dès leur publication.'));
+  list.forEach(j=>{const r=el('div','row'),l=el('div');l.append(link(j.url,j.title));
+   if(Date.now()-new Date(j.first_seen)<864e5)l.append(el('span','new','Nouveau'));
+   r.append(l,el('div','meta','Publiée le '+day(j.first_seen)),el('div','meta',j.studio+(j.location?', '+j.location:'')));box.append(r)})};
+ $('#f').onchange=draw;draw();
+ const nb=$('#news');
+ if(!news.items.length)nb.append(el('p','empty','Pas encore d’actualités. Elles arrivent après la première exécution.'));
+ news.items.forEach(n=>{const r=el('div','row'),l=el('div');l.append(link(n.url,n.title));
+  r.append(l,el('div','meta',n.date?day(n.date):''),el('div','meta',n.studio));nb.append(r)});
+});
+</script><script>
+fetch('studios.json').then(r=>r.json()).then(c=>{
+ const L=c.studios,box=$('#studios'),names={animation:'Animation',vfx:'VFX',jeu:'Jeu vidéo'};
+ box.append(el('p','sub',`${L.filter(s=>s.enabled).length} studios surveillés sur ${L.length}. Pour en activer un, ajoute sa page carrières dans studios.json.`));
+ ['animation','vfx','jeu'].forEach(k=>{const g=L.filter(s=>s.sectors.includes(k)),d=el('details');
+  d.append(el('summary',0,`${names[k]} (${g.length})`));
+  g.forEach(s=>{const r=el('div','row'),l=el('div');l.append(s.careers?link(s.careers,s.name):document.createTextNode(s.name));
+   r.append(l,el('div','meta',s.enabled?'Surveillé':'À configurer'),el('div','meta',s.region));d.append(r)});
+  box.append(d)});
+});
+</script></main></body></html>
