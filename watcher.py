@@ -70,6 +70,7 @@ def fetch_news(name):
 def main():
     cfg = load("studios.json", {})
     inc, exc = re.compile(cfg["keywords_include"], re.I), re.compile(cfg["keywords_exclude"], re.I)
+    loc_re = re.compile(cfg["locations_include"], re.I) if cfg.get("locations_include") else None
     state = load("state.json", None)
     first_run = state is None
     seen = {} if first_run else state.get("seen", {})
@@ -88,6 +89,8 @@ def main():
             continue
         for title, loc, url in found:
             if not inc.search(title) or exc.search(title):
+                continue
+            if loc_re and loc and not loc_re.search(loc):
                 continue
             job = {"studio": s["name"], "title": title, "location": loc, "url": url,
                    "first_seen": seen.get(url, {}).get("first_seen", now.isoformat(timespec="seconds"))}

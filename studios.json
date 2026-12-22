@@ -1,6 +1,6 @@
 {
- "keywords_include": "animat(or|eur|rice|ion)|rigging|crowd|layout",
- "keywords_exclude": "\\b2d\\b|motion (design|graphic)|storyboard|coordinat|producer|production manager|compositing|\\bfx\\b|effects|teacher|enseignant",
+ "keywords_include": "animat(or|eur|rice|ion)",
+ "keywords_exclude": "\\b2d\\b|motion (design|graphic)|storyboard|coordinat|producer|production manager|compositing|\\bfx\\b|effects|teacher|enseignant|comptab|accountant|finance|payroll|paie|recruit|recrut|human resources|ressources humaines|\\bhr\\b|administrat|assistant|technicien\\.ne|legal|juridique|marketing|it support|sales|vente",
  "studios": [
   {
    "name": "Mikros Animation",
@@ -2066,5 +2066,6 @@
    "enabled": false,
    "news": false
   }
- ]
+ ],
+ "locations_include": "montr|qu[ée]bec|\\bqc\\b|saguenay|sherbrooke|laval|canada|remote|télétravail"
 }
