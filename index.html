@@ -1,56 +1,73 @@
 <!doctype html><html lang="fr"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1f43c8"><link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
 <title>Veille studios — animation 3D</title>
 <style>
 :root{--bg:#e8edf1;--ink:#16222c;--mute:#5b6b78;--line:#c3ced7;--acc:#1f43c8;--card:#f6f8fa}
 @media (prefers-color-scheme:dark){:root{--bg:#141b22;--ink:#e6edf2;--mute:#8fa1af;--line:#2b3946;--acc:#7c9cff;--card:#1b242d}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
-main{max-width:860px;margin:0 auto;padding:32px 20px 64px}
-h1{font:700 2rem/1.15 Georgia,serif;margin:0 0 4px}h2{font:700 1.2rem Georgia,serif;margin:40px 0 8px}
-.sub{color:var(--mute);margin:0 0 24px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+main{max-width:860px;margin:0 auto;padding:28px 18px 64px}
+h1{font:700 1.9rem/1.15 Georgia,serif;margin:0 0 4px}h2{font:700 1.2rem Georgia,serif;margin:40px 0 8px}
+.sub{color:var(--mute);margin:0 0 20px}
 .row{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:14px 0;border-top:1px solid var(--line)}
 .row a{color:var(--ink);font-weight:600;text-decoration:none}.row a:hover,.row a:focus-visible{color:var(--acc);text-decoration:underline}
 .meta{color:var(--mute);font-size:.9rem}.new{background:var(--acc);color:var(--bg);font-size:.75rem;padding:1px 7px;border-radius:3px;margin-left:8px}
-.empty{padding:16px;background:var(--card);border-left:3px solid var(--acc)}
-summary{cursor:pointer;font-weight:600;padding:10px 0}select{font:inherit;background:var(--card);color:var(--ink);border:1px solid var(--line);padding:6px 10px;margin-bottom:8px}
+.empty,.box{padding:14px 16px;background:var(--card);border-left:3px solid var(--acc)}
+select,input,button{font:inherit;background:var(--card);color:var(--ink);border:1px solid var(--line);padding:10px 12px;min-height:44px;border-radius:6px}
+button{background:var(--acc);color:var(--bg);border-color:var(--acc);font-weight:600;cursor:pointer}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}.bar>*{flex:1 1 180px}
+summary{cursor:pointer;font-weight:600;padding:12px 0}
+@media(max-width:560px){.row{grid-template-columns:1fr}h1{font-size:1.5rem}}
 </style></head><body><main>
 <h1>Offres en animation 3D</h1>
-<p class="sub">Studios du Québec. Mise à jour toutes les 5 minutes.</p>
-<select id="f" aria-label="Filtrer par studio"><option value="">Tous les studios</option></select>
+<p class="sub">Studios du Québec. Données mises à jour toutes les 5 minutes.</p>
+<div class="bar"><select id="f" aria-label="Filtrer par studio"><option value="">Tous les studios</option></select>
+<input id="q" type="search" placeholder="Rechercher un poste" aria-label="Rechercher"><button id="inst" hidden>Installer l’application</button></div>
 <div id="jobs"></div>
+<h2>Alertes sur cet appareil</h2>
+<div class="box"><p class="sub" style="margin:0 0 10px">Entre ton sujet ntfy pour ouvrir tes alertes en un clic. Il reste dans ce navigateur et n’est envoyé nulle part.</p>
+<div class="bar"><input id="topic" placeholder="ton-sujet-ntfy" aria-label="Sujet ntfy"><button id="save">Enregistrer</button></div>
+<p class="meta" style="margin:8px 0 0"><a id="open" target="_blank" rel="noopener" hidden>Ouvrir mes alertes</a></p></div>
 <h2>Projets en cours et en préparation</h2>
 <p class="sub">Actualités récentes sur chaque studio (mise à jour toutes les 6 heures).</p>
 <div id="news"></div>
-<h2>Studios suivis</h2>
-<div id="studios"></div>
+<h2>Studios suivis</h2><div id="studios"></div>
 <script>
 const $=s=>document.querySelector(s);
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
-const link=(href,txt)=>{const a=el('a',0,txt);a.href=href;a.target='_blank';a.rel='noopener';return a};
+const link=(h,t)=>{const a=el('a',0,t);a.href=h;a.target='_blank';a.rel='noopener';return a};
+const ls={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
 const day=d=>new Date(d).toLocaleDateString('fr-CA',{day:'numeric',month:'long',year:'numeric'});
-Promise.all([fetch('jobs.json').then(r=>r.json()),fetch('news.json').then(r=>r.json())]).then(([jobs,news])=>{
- const studios=[...new Set(jobs.map(j=>j.studio))];
- studios.forEach(s=>{const o=el('option',0,s);o.value=s;$('#f').append(o)});
- const draw=()=>{const v=$('#f').value,box=$('#jobs');box.replaceChildren();
-  const list=jobs.filter(j=>!v||j.studio===v);
-  if(!list.length)box.append(el('p','empty','Aucune offre en animation 3D pour le moment. Les nouvelles offres apparaîtront ici dès leur publication.'));
-  list.forEach(j=>{const r=el('div','row'),l=el('div');l.append(link(j.url,j.title));
-   if(Date.now()-new Date(j.first_seen)<864e5)l.append(el('span','new','Nouveau'));
-   r.append(l,el('div','meta','Publiée le '+day(j.first_seen)),el('div','meta',j.studio+(j.location?', '+j.location:'')));box.append(r)})};
- $('#f').onchange=draw;draw();
- const nb=$('#news');
- if(!news.items.length)nb.append(el('p','empty','Pas encore d’actualités. Elles arrivent après la première exécution.'));
- news.items.forEach(n=>{const r=el('div','row'),l=el('div');l.append(link(n.url,n.title));
-  r.append(l,el('div','meta',n.date?day(n.date):''),el('div','meta',n.studio));nb.append(r)});
-});
-</script><script>
-fetch('studios.json').then(r=>r.json()).then(c=>{
- const L=c.studios,box=$('#studios'),names={animation:'Animation',vfx:'VFX',jeu:'Jeu vidéo'};
- box.append(el('p','sub',`${L.filter(s=>s.enabled).length} studios surveillés sur ${L.length}. Pour en activer un, ajoute sa page carrières dans studios.json.`));
- ['animation','vfx','jeu'].forEach(k=>{const g=L.filter(s=>s.sectors.includes(k)),d=el('details');
-  d.append(el('summary',0,`${names[k]} (${g.length})`));
+const prev=+ls.get('lv')||0;let jobs=[],news={items:[]},studios=[];
+const isNew=j=>{const t=new Date(j.first_seen).getTime();return Date.now()-t<864e5||(prev&&t>prev)};
+function drawJobs(){const v=$('#f').value,q=$('#q').value.toLowerCase(),box=$('#jobs');box.replaceChildren();
+ const list=jobs.filter(j=>(!v||j.studio===v)&&(!q||(j.title+' '+j.studio).toLowerCase().includes(q)));
+ if(!list.length)box.append(el('p','empty','Aucune offre en animation 3D pour le moment. Les nouvelles offres apparaîtront ici dès leur publication.'));
+ list.forEach(j=>{const r=el('div','row'),l=el('div');l.append(link(j.url,j.title));if(isNew(j))l.append(el('span','new','Nouveau'));
+  r.append(l,el('div','meta','Détectée le '+day(j.first_seen)),el('div','meta',j.studio+(j.location?', '+j.location:'')));box.append(r)})}
+function drawRest(){const sel=$('#f'),cur=sel.value;sel.replaceChildren(new Option('Tous les studios',''));
+ [...new Set(jobs.map(j=>j.studio))].forEach(s=>sel.append(new Option(s,s)));sel.value=cur;
+ const nb=$('#news');nb.replaceChildren();
+ if(!news.items.length)nb.append(el('p','empty','Pas encore d’actualités.'));
+ news.items.forEach(n=>{const r=el('div','row'),l=el('div');l.append(link(n.url,n.title));r.append(l,el('div','meta',n.date?day(n.date):''),el('div','meta',n.studio));nb.append(r)});
+ const box=$('#studios');box.replaceChildren(el('p','sub',`${studios.filter(s=>s.enabled).length} studios surveillés sur ${studios.length}.`));
+ const names={animation:'Animation',vfx:'VFX',jeu:'Jeu vidéo'};
+ ['animation','vfx','jeu'].forEach(k=>{const g=studios.filter(s=>s.sectors.includes(k)),d=el('details');d.append(el('summary',0,`${names[k]} (${g.length})`));
   g.forEach(s=>{const r=el('div','row'),l=el('div');l.append(s.careers?link(s.careers,s.name):document.createTextNode(s.name));
-   r.append(l,el('div','meta',s.enabled?'Surveillé':'À configurer'),el('div','meta',s.region));d.append(r)});
-  box.append(d)});
-});
+   r.append(l,el('div','meta',s.enabled?'Surveillé':'À configurer'),el('div','meta',s.region));d.append(r)});box.append(d)})}
+async function load(){const g=u=>fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()});
+ try{[jobs,news,studios]=await Promise.all([g('jobs.json'),g('news.json'),g('studios.json')].map(p=>p.then(x=>x)));
+  studios=studios.studios||studios;drawRest();drawJobs()}catch(e){$('#jobs').replaceChildren(el('p','empty','Impossible de charger les données. Réessaie dans un instant.'))}}
+$('#f').onchange=drawJobs;$('#q').oninput=drawJobs;
+const t=ls.get('topic')||'';$('#topic').value=t;
+function setOpen(v){const a=$('#open');if(v){a.href='https://ntfy.sh/'+encodeURIComponent(v);a.hidden=false}else a.hidden=true}setOpen(t);
+$('#save').onclick=()=>{const v=$('#topic').value.trim();ls.set('topic',v);setOpen(v)};
+let dp;addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e;$('#inst').hidden=false});
+$('#inst').onclick=()=>{if(dp)dp.prompt()};
+addEventListener('pagehide',()=>ls.set('lv',Date.now()));
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
+setInterval(()=>{if(!document.hidden)load()},3e5);
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+load();
 </script></main></body></html>
