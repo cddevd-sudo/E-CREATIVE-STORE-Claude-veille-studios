@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:05:14+00:00",
+ "updated": "2026-12-25T23:05:32+00:00",
  "items": [
   {
    "studio": "Mikros Animation",
@@ -123,6 +123,12 @@
   },
   {
    "studio": "Sphere Animation",
+   "title": "La série animée « Screech Owls » débarque sur vos écrans avec des scènes de hockey déjantées, avec P.K. Subban. - Animation Magazine",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT0djUUItMzdnR2JXN2Ric0RwREZnOExlTl9CUy1MRlNLNVJidUpyWWNna0QtczRpSTY0VTMwdmdjekdqbktER1JrRWstcmRGNnl0V1FhaVJCR0xWNGJJZnY4aEZkbF9MclQzTENlNlpOZF9BVUw3aGxvVDBLTTFDZDViT0U1Y1AyQkxwV3c5cFdEemNrOEd2U3VwN1d1dXB4WmtjLU5UMkFiR3ZXNGRiRVRFeWYxUElRR3d3M0ZBSE03OW92ZVZIcVhLVmJhQQ?oc=5",
+   "date": "Tue, 06 Oct 2026 07:00:00 GMT"
+  },
+  {
+   "studio": "Sphere Animation",
    "title": "Red Ketchup à Télétoon | La Presse - La Presse",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaU1Kc2Mtd29XVG02ZmRqQ1EyWTlHbG1lSmlrZU8yWnRHajFIZjJicS1palpYZEJFV21NRkJsUnJKdTlrUW83cHg5TUI4eHc3cW85MFYwR1ZGV19KUUdib0YxejRQUW14ZXozd3c4ZWJQdmxJRHNkV0N2ZkprWmdXVXNUQQ?oc=5",
    "date": "Tue, 26 Apr 2022 07:00:00 GMT"
@@ -132,12 +138,6 @@
    "title": "Oasis Animation produit une nouvelle saison de « Martha Bla Bla » - Qui fait Quoi",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aVi1LRGs1ZnR0YTVDYmdLaGNPMi15YUQtX2lSX29ILTV6b01HYlBNS1pfYnNZb1dKY1ExLVhWeEJTd1k1TWxpNTN0STVBZw?oc=5",
    "date": "Fri, 02 Feb 2024 03:03:56 GMT"
-  },
-  {
-   "studio": "Sphere Animation",
-   "title": "La série animée « Screech Owls » débarque sur vos écrans avec des scènes de hockey déjantées, avec P.K. Subban. - Animation Magazine",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT0djUUItMzdnR2JXN2Ric0RwREZnOExlTl9CUy1MRlNLNVJidUpyWWNna0QtczRpSTY0VTMwdmdjekdqbktER1JrRWstcmRGNnl0V1FhaVJCR0xWNGJJZnY4aEZkbF9MclQzTENlNlpOZF9BVUw3aGxvVDBLTTFDZDViT0U1Y1AyQkxwV3c5cFdEemNrOEd2U3VwN1d1dXB4WmtjLU5UMkFiR3ZXNGRiRVRFeWYxUElRR3d3M0ZBSE03OW92ZVZIcVhLVmJhQQ?oc=5",
-   "date": "Tue, 06 Oct 2026 07:00:00 GMT"
   },
   {
    "studio": "Sphere Animation",
@@ -411,15 +411,15 @@
   },
   {
    "studio": "Normal Studio",
-   "title": "Les 10 ans de Normal Studio - MilK Decoration",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fRjFad01Rb2lGcTctSW1HXzZXSlM4NkdzY0hFYVJWZTZVWWd2aF9RNEs0aTZMc1lWYkpKVTdlOUJnV25Wb2FLcFkzaGRzR0dyVkZqLWxLYkJjSXExU056UnNHMzRPZmFXckZF?oc=5",
-   "date": "Fri, 11 Mar 2016 08:00:00 GMT"
-  },
-  {
-   "studio": "Normal Studio",
    "title": "Normal Studio, en deux temps trois mouvements - Nonfiction.fr",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM3RhRzlFc211VDVyQnhwbTVybzhrTlB3Rl82NVNrM1FtMmpUd0xyeVh2dExYdE03SFZIcWFBaVgwNkxodS12cUFORlB4dU1LQzBTQ3BuQVdJX2Vla3pYaE16NkFoc3NsYXcxNUhoVF92Z1FkSi14NFFjTW96S1FmYXg3eFJSRE1PZTFwSUVNd0k?oc=5",
    "date": "Mon, 21 Jun 2010 07:00:00 GMT"
+  },
+  {
+   "studio": "Normal Studio",
+   "title": "Les 10 ans de Normal Studio - MilK Decoration",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fRjFad01Rb2lGcTctSW1HXzZXSlM4NkdzY0hFYVJWZTZVWWd2aF9RNEs0aTZMc1lWYkpKVTdlOUJnV25Wb2FLcFkzaGRzR0dyVkZqLWxLYkJjSXExU056UnNHMzRPZmFXckZF?oc=5",
+   "date": "Fri, 11 Mar 2016 08:00:00 GMT"
   },
   {
    "studio": "Peak Media",
@@ -591,21 +591,21 @@
   },
   {
    "studio": "Frima Studio",
-   "title": "Un pionnier du divertissement jeunesse d'ici veut bâtir un succès mondial comme «Caillou» - Journal de Québec",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQjFud29OWHZvaE1VNW9uTEEwdjlFTlpBY2ZsUXZYYzlIMEx0MXRBb2FnMkRVSDIzcFVIcjNoVW9nQVVjMXl0ZEE4c1dHVXRaN19MUlVmellTT1FCN2trcmd0b010NEVjQTlfTE9vVUFZc242Sm5EdGFXNGJVQV82TWktTmVEdTN5S0FyMFFvQm1QZEZKRklLM0hFam9KYnlTSW13?oc=5",
-   "date": "Fri, 03 Feb 2023 08:00:00 GMT"
-  },
-  {
-   "studio": "Frima Studio",
    "title": "Nouveau studio pour Frima - Radio-Canada",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HeF91V0hNTEhNaXFHbWptRkJ4SnFhM2FvZUZtQ3BlXzR2Umw2VUNiZl9OQ09Vc09INmNVTm5zOGlZLTJpeHk2OGZpYS1Jb180RlNqaTJnOFNWd29xcUloSUZteERnYjJWQlFCeUtCNDd0LTN6UWNxcWdNUno?oc=5",
    "date": "Tue, 31 May 2011 07:00:00 GMT"
   },
   {
    "studio": "Frima Studio",
-   "title": "Frima à Montréal d'ici un an - La Presse",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSmVRb08zdEhZaERHU0o0QnNtUDNHQlZOaHI4eWRoa2dOSW1zbE14cFBDdXJlRGVDeGlvai1SWVVzcGcyUi0tal94TVo5WjE0RXRZNlBZaXJES1gwNVI0bUZjMTJOMWNqVk1LWVh2WXJjMGhxWFpfbWRHeWpHUm5xaFNzdlBFd2F3TEI0M0ZITUNTMWVPYXhJLXR3?oc=5",
-   "date": "Mon, 26 Nov 2012 08:00:00 GMT"
+   "title": "Un pionnier du divertissement jeunesse d'ici veut bâtir un succès mondial comme «Caillou» - Journal de Québec",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQjFud29OWHZvaE1VNW9uTEEwdjlFTlpBY2ZsUXZYYzlIMEx0MXRBb2FnMkRVSDIzcFVIcjNoVW9nQVVjMXl0ZEE4c1dHVXRaN19MUlVmellTT1FCN2trcmd0b010NEVjQTlfTE9vVUFZc242Sm5EdGFXNGJVQV82TWktTmVEdTN5S0FyMFFvQm1QZEZKRklLM0hFam9KYnlTSW13?oc=5",
+   "date": "Fri, 03 Feb 2023 08:00:00 GMT"
+  },
+  {
+   "studio": "Frima Studio",
+   "title": "Le jeu vidéo, une passion devenue métier pour Martin Brouard - Monlimoilou",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcDhsWHUyTnZxaEhHR2FXRGFxc2lQSE1QaXJkelB1TDhfa2dNcFpaZjRwWkxuNDZKLTNYMjFrUlVFQkdHQnZwWGxIMEt2Qk9HcDdyZ2lnMHhLVmlMVDZqRVF4SjFaQmhlYnE4TUVYY1VnRHdfY1ZQVVpyam1qZnJYT0ptYw?oc=5",
+   "date": "Wed, 25 Jan 2023 08:00:00 GMT"
   },
   {
    "studio": "Happy Camper Media",
@@ -771,15 +771,15 @@
   },
   {
    "studio": "Groupe PVP",
-   "title": "La maison du pêcheur en première mondiale au FFM - Films du Québec",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3QXRPYjZkZDRxZEMweWU4U2ZKSG5QeVg2bmNtbThxU2Ytc2ZFbGlWV2EzS3JFMTNmR3R1NHlFWlg0bGsyeXVid2dKVTF0S2p5UktfakhmdkkzSmJuYlBRMnFtLXlqTE00cU55WWFqYy12Z0RwRFBn?oc=5",
-   "date": "Tue, 18 Jun 2013 07:00:00 GMT"
+   "title": "La série d’animation « Jack » diffusée sur TVO - Qui fait Quoi",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNczJZa29sLW9vcGdBUzFaNUFqRW53c2R5NVotd2FLeDJVRlF3Qmk0eTBzdnduZTQ4QnFfOTBvUmk3TW91Q1Zsem5ib1BmZGJHcGp2WEZXVlA2QjNwT1JZZFdudmo0OHF3alhVVEtjMHc2ZGs1WmRaY2FUQm1MS1Vqcg?oc=5",
+   "date": "Mon, 07 Jul 2025 01:06:56 GMT"
   },
   {
    "studio": "Groupe PVP",
-   "title": "« Société de performance », dans le cadre de la série « Faut en parler », à Télé-Québec le 17 octobre - Qui fait Quoi",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jeEQxYTFZT2MyNm5DZDJZdTZRLXFCbGpzTWxBTEhjMWdsWVZrR2xFdGxGNldwd2hqOTdfc09SeDdSRDdYYlA4ZzFHUHQ5Zw?oc=5",
-   "date": "Sat, 09 Mar 2024 20:47:06 GMT"
+   "title": "La maison du pêcheur en première mondiale au FFM - Films du Québec",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3QXRPYjZkZDRxZEMweWU4U2ZKSG5QeVg2bmNtbThxU2Ytc2ZFbGlWV2EzS3JFMTNmR3R1NHlFWlg0bGsyeXVid2dKVTF0S2p5UktfakhmdkkzSmJuYlBRMnFtLXlqTE00cU55WWFqYy12Z0RwRFBn?oc=5",
+   "date": "Tue, 18 Jun 2013 07:00:00 GMT"
   },
   {
    "studio": "Groupe PVP",
@@ -846,6 +846,36 @@
    "title": "À Tréflévénez, un nouvel atelier de peinture et d’assemblage chez Emily - Le Télégramme",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbWprbzBXNS1VWDZySDU0Wm5nVk5GOW1LZjFJNFdKZGl2RjRYY2ppQXIwMHJSbFJiWFRwc0ExdWJ6Y1VycFRzbVlCNXF3M3Z0R282Nm9mejBhM0FUaE1oelgwa0lEWXUybnpnUzZobFA2MG1sSDlXZlI5TWx0cjg4UWVoQjB5VTB6dlpjWkhIbldsTnF2Y3hJXy04X1dfUTk4aTZ6M0hRcUhPSWM1X3ZuLTFyc2hBQktlcTZBSDVHZm5yazhsR19MVTc4Z2lOZkx0Szhz?oc=5",
    "date": "Thu, 11 Dec 2025 08:00:00 GMT"
+  },
+  {
+   "studio": "CDRIN",
+   "title": "Quand la recherche propulse le jeu vidéo - Le Devoir",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOVExNkVpRTc3WnZ5c1N0QkEwVV8zWTB5RFVPOENteWNJcmhrOVRFOGxOOHpkZE9ZVnY0ZHhJUjZhN2ZRenFaRlN3RThiZnViMVdjRzdWenlKRUpkMjJMVURubEJFVTZzWEpZaWwxeWgyQl9BWGZLQWZFQmpqR2FXWVMyWEIyXzFpVVJKclhB?oc=5",
+   "date": "Sat, 08 Mar 2025 08:00:00 GMT"
+  },
+  {
+   "studio": "CDRIN",
+   "title": "Khalid Djado prend la direction générale du CDRIN - Cégep de Matane",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcldWR3RnTzVEVjlPNXkwM2FZSGNHZ1J4YzM1YWEzaFRqcW9UblRBVWV2UzNZRjZldVBmcWRvU1RQRG9HVzBIc1Z1bi1URmYtQkhFTlhQM1hyNHhzalZISUhmbUpLOUJheFZYVUEtd1BaMkxfUzB0NVZKWGJoUHFveXJ3WTh3YXJqeWNpUTVnOHY0ZXFYX2c?oc=5",
+   "date": "Mon, 17 Aug 2026 07:00:00 GMT"
+  },
+  {
+   "studio": "CDRIN",
+   "title": "À Matane, le CDRIN perd sa direction - Radio-Canada",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTXZPUHdQNnR6a2xXdWF6d1pQRXcxZEFhWm1NS3h2MVpDelFJWHVHMG1IQWN1N1NFNmRXRGZNSXlwa3ZMUm0yRmVwc1lGempYV20xcVBmbEljbmsyallyYTQwQ0RXdjRoODNoMGI2TU5ubE5NQzVSUWNfVUw3QVdxV2g2T1ZvSlZ5cTBOOGFqNFlGaGVjWGlfb05HNm92ZFBMZ3YzSlZ5TnVQYVgydkVqV0FzaldNaVVjbjlNZw?oc=5",
+   "date": "Wed, 21 Jan 2026 08:00:00 GMT"
+  },
+  {
+   "studio": "CDRIN",
+   "title": "Intelligence artificielle | Pas seulement à Montréal, à Matane aussi - La Presse",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ2xiUDRiaHhsa2x6TVlCZ212aFRGb0w2alRlRlFKZC1SaVlTRGhwbG04amFaU2VzS056RW0zbUFpc2FmWTJFQThTakg5Yng1RVpMSjVJdTVfVXFXU0pMemw0Q1VfNjNjM3BKMlRWY1ZBQXZjaXdvS05QTTZwN1VONXVXS1hwdzNKUTlaTmx4Y3A0bVN5RDJneWNWc2RZUXY4eXhJOEVERTVxZGR3Yk1Qc05YR2F0dG9odXFZYTJWMVA?oc=5",
+   "date": "Fri, 17 Feb 2023 08:00:00 GMT"
+  },
+  {
+   "studio": "CDRIN",
+   "title": "Le CDRIN fait un pas de plus dans l’industrie du divertissement - Radio-Canada",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbzhoVmU2WUpiUG5HZVNoLW5YWGFJTnVRcWZ2ZVlHVlQ2Y0l0ckYwVGphd2VUdmE1Ml9TS3BpeFktRlZ2Vlpscy14eXREQndtZV8tS01SSDh1NURTRHBiaG1RQloxZHhQQ3JsNkRfLTFLQVpuUUhKSGFGTGowQzdKUGtsRllpQnBDZEpETnJ6dHB1UzVhVVRMOEt4ck5NQ0VIQ3ZsaGo4NnI1QQ?oc=5",
+   "date": "Mon, 11 Apr 2022 07:00:00 GMT"
   },
   {
    "studio": "Nadagam Films",
@@ -974,28 +1004,34 @@
    "date": "Sat, 29 Feb 2020 08:00:00 GMT"
   },
   {
-   "studio": "Barnstorm VFX",
-   "title": "Investissements américains : Montréal maintient son attractivité - Montréal International",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONVg4dVlpRWx1VVRrZEZkMk95dVM2Q0hfdlZiZHRWYkVzMC01NmNIR3RWczcyZ2tjOE5NMG11MnJwRXV5TGlJMVh6UUhVSVd4bEJaOXhZX25ZOTZrc1ZCQXB0NEs4cnVqcU5iTzZDbHpET0dRYWpYZFBuWFFsUUVGUWN2d2xqQ29nWjRoeFNzT1MxdVNiOTBwbDNwVk1odlVjUENzcjZCRVdFOFlQT3FvOVp4UHhZQQ?oc=5",
-   "date": "Tue, 18 Nov 2025 08:00:00 GMT"
+   "studio": "FOLKS VFX",
+   "title": "Folks VFX : une croissance plus lente que prévue - Informe Affaires",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTUV1OWlVYUZHd0ROaVBaYWhOcWJWQk1mN0JsbFJLaUlqdDhUV04tMXdRdkZTM1VpWnZrR0ZZWUN2U0lkTGJXZkxRaWhfZFgwWFF3VkpEeWItaEV4MHQ4WjFKaHZZck96endDckFxa1NadGdpVmxRbFpJTldIWXhGSVdpSDhadWsxb05JbEFEXzE3aXN1NHc?oc=5",
+   "date": "Mon, 09 Dec 2024 08:00:00 GMT"
   },
   {
-   "studio": "Barnstorm VFX",
-   "title": "Liste des nommés aux 97e Oscars : Tout sur les films d’animation et d’effets visuels en lice - Animation Magazine",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQzlac0NhVnZCSVpCLVlaZDhSWVFaQVpkU3NSdnRMakMzaHQyeWtxYlEyeld0X1hYcVlzWGFVaUdfeElNZkM4VFB1VEZlckJQY0twOWVpbU5jT1ZFcTV4ZDZCOE1ybkJvaVpZelQxdHlQbUdQbE1CVGhTak5tTFN1NFcyUEc4eVlXN2pvYkpHd1dXZ01zN0RkQUZtbjYxX2xjNXc?oc=5",
-   "date": "Tue, 17 Dec 2024 08:00:00 GMT"
+   "studio": "FOLKS VFX",
+   "title": "Un peu de Shawinigan dans « Happy Gilmore 2 » - L’Hebdo du St-Maurice",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbmdkeDdaZUFmeWhFSzdVSmxDQmh6UmRWNDk5ak1QX2JmOEszc1ZCZzdmRHZjREtwY2NSN1B1ZTMtZV9pVlk0QVBRNVJpckpGMjhLdDh0ajRLLXdVU1AwbkI3cVpmN01rbGtNd2pVWl9zUlY4bFYwUkZlWXBDcnFBODFCZjVFcmY2Vm9ZQg?oc=5",
+   "date": "Wed, 22 Oct 2025 07:00:00 GMT"
   },
   {
-   "studio": "Barnstorm VFX",
-   "title": "Le Shogun (Série télévisée 2024–2026) - Distribution et équipe technique - IMDb",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xY3lfUHpsamtjb2pibjAtcmFsVzFSYTlzeGs2NkpzRHh6T05TN3VUaFJRQ0k2NTVMSGFNVmZmeEdVam5yaFVTOFVkMExtSks5TWxNZHVhbkFfeGxpdlo2TDVqZ2RLQQ?oc=5",
-   "date": "Wed, 09 Apr 2025 15:36:34 GMT"
+   "studio": "FOLKS VFX",
+   "title": "CAFÉ : le nouvel événement des effets visuels et de l'animation, les 7-8 juin 2022 à Montréal - CTVM-info",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYnZYZjJNZUhydkl1bER4aTJVOGg2aERSM1hXNVZlREQtOUxZTFcyMmpTNEY2aWNDd2hPYzhEWWRSWlpqWjliRzUxSWJ1N0M3UDJlUTNDMXJXbFdaRzJwWkx1RXlfa3ltSF9lckxkQzl0OWN4a256TUZXZ2l4QWhmSE41MGN3YXBXb09wN19EOFVxUFdERlA0LUNBZ0tiNm80aFhORUMxNzZPSkdi?oc=5",
+   "date": "Wed, 08 Jun 2022 07:00:00 GMT"
   },
   {
-   "studio": "Barnstorm VFX",
-   "title": "5 génériques de séries qui ont marqué l’année 2017 - VL Média",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WTVhyTEgyU1RVbll4YndzNnZPTHNZMncxR01QNVRRMUhKeC16RzFlQ0NRUmx6ZkVzWHZsMFVEb3RwMzBBdW01MmJ5Z2RZUnBSNU9Fdkw1cDBscFg4OE92TXRETGdkMmttTWtZLUcyQ0xzNDcw?oc=5",
-   "date": "Sat, 23 Dec 2017 08:00:00 GMT"
+   "studio": "FOLKS VFX",
+   "title": "Matthieu Chatelier organise un « sit-in » pour sensibiliser Québec aux travailleurs des VFX - Qui fait Quoi",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82MGNlU0VOWVZ4RmpjRnI5bGF2NkNaSTh5NEtIOG1IZTZuMHBsMV8tMXNjTENiTERuUEd6eFZISWNRSHpRSHViUGdVQWI5ZDg?oc=5",
+   "date": "Tue, 11 Jun 2024 07:00:00 GMT"
+  },
+  {
+   "studio": "FOLKS VFX",
+   "title": "La peur du clown : le superviseur des effets visuels de « Ça : Bienvenue à Derry » nous dévoile les horreurs visuelles de la série - Animation Magazine",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbnJQUnlBZ3hJRUZhazJYMXQ5cTBKeGE3ZjRudzMtM1JEaHRVTk9oZldvOEV3NHVrakRmOWFyRV9jaFBpbWpUVGh2WXRkZy1HR3hwLVlHaHB1ZDJ3dzBkQl9KNUUyRVl3RkFSX1pxZGpmVnJkY2l1TXJ6SkljTDdTWW5jSEF4WjB4U2tGeTc3WDEwTy0wRDFSRWVJUWpPLXR2Z2Zud25OQXpwWklaWDctZFU5c3NkLWxUR2pTVkZoRld6cjNGM3F3dzIwbzFJOFFMMzE4MC1xa0ZZdw?oc=5",
+   "date": "Fri, 31 Oct 2025 07:00:00 GMT"
   },
   {
    "studio": "Hybride Ubisoft",
@@ -1008,6 +1044,36 @@
    "title": "Star Wars Outlaws : Digital Foundry analyse la version Nintendo Switch 2 - Nintendo-Town",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWk9hQlhiRzJiNzFNQUNwSGZiLXNhS01ib0prbUhCY1M3YkF2X2JVUHlVejFPR2xydzRkS3dadXZIaHhaWE5CNDVYdl8wVmkxZWNndmF4LW5NdGo5LXFGRFI1cmZRODk5WF8tWWlMRkY1ZkZHeE5BM2VZSGg5NERfTUc3MEZLZXVsSkFOWHhwQVZiNHdwVW5kbzNKT0F6ZkIxMEgwTFdCeVdMMDBfbFFBVA?oc=5",
    "date": "Fri, 05 Sep 2025 07:00:00 GMT"
+  },
+  {
+   "studio": "Outpost VFX",
+   "title": "Effets visuels: le studio britannique Outpost VFX s'implante à Montréal - La Presse",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObUtNZXhoQ0RfX3ZIX1Z4bDFSd2xMUjBPaF9USXhZOVNlclZyVTBLSG1wNDY2QVdneC1BYXZ4dHBockk2X2d3YXhIZ3AyekcyRXFwejg0Sl9wVEluU1hqbEYtLW5wbWpLMG03UnBtNmxIcm1lZWljTzl5SWlvWDRsZFZpSTRrdUMzZ281Y2hIY3ZyUjNsMUdyR1g2eDE0cEw2Z0d4bEtLNHB6d1JIemlpdkl5UmxSeTEtYl9ldDRabTJYajJWVzE1XzFBbzdpai10RUNVcXJn?oc=5",
+   "date": "Fri, 08 Mar 2019 08:00:00 GMT"
+  },
+  {
+   "studio": "Outpost VFX",
+   "title": "Dans les coulisses des effets visuels envoûtants de « Wicked - Animation Magazine",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSFFJa0oxOXRnTXNCbWV5VlhZdVB2MUt4bmg3bXhLUlA2Mm5Wb3p4ZXhmUXM1S1JCUmEwTjBNYnlETEhVM1JqWHJQV1E2U19xdlpUZS1NS0tZdlpoR2tHYmJ0ZUZXRERuVWdjbDhYMDkzNkZ3WVc1RGY1SUMtWUtuQU9fS0ZyR19iNUdtTU5jU0tucTJpS01JUA?oc=5",
+   "date": "Tue, 24 Dec 2024 08:00:00 GMT"
+  },
+  {
+   "studio": "Outpost VFX",
+   "title": "Les nominations aux Oscars pour le meilleur long métrage d'animation, le meilleur court métrage d'animation et les meilleurs effets visuels ont été annoncées. - Animation Magazine",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU29rZ2FHVFZWLWdkTks0VlhKQkdtWjJtbjUxSnNycl9tdVhoV0ZaRUVrQjR6OXJta0dfMGcxbVRuRkNMS3F5ODA5cjRxejk0c3dwQUVkMnJsN2NSSFFxVzM3WW5BS3hEZ0pKR2dlSnl1ZnNsN0FraVBaTEl4VlpkdkNYUWpxZEVFUnpRUFp0TXJod0JtSzZJNHFrZEdub1Z0Qlk3UTV5Q1BQMno1bFdBVFBNSkg?oc=5",
+   "date": "Thu, 22 Jan 2026 08:00:00 GMT"
+  },
+  {
+   "studio": "Outpost VFX",
+   "title": "Liste des nommés aux 97e Oscars : Tout sur les films d’animation et d’effets visuels en lice - Animation Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQzlac0NhVnZCSVpCLVlaZDhSWVFaQVpkU3NSdnRMakMzaHQyeWtxYlEyeld0X1hYcVlzWGFVaUdfeElNZkM4VFB1VEZlckJQY0twOWVpbU5jT1ZFcTV4ZDZCOE1ybkJvaVpZelQxdHlQbUdQbE1CVGhTak5tTFN1NFcyUEc4eVlXN2pvYkpHd1dXZ01zN0RkQUZtbjYxX2xjNXc?oc=5",
+   "date": "Tue, 17 Dec 2024 08:00:00 GMT"
+  },
+  {
+   "studio": "Outpost VFX",
+   "title": "Le superviseur des effets visuels de « La Ballade des oiseaux chanteurs et des serpents » nous dévoile les coulisses du nouveau préquel de « Hunger Games » - Animation Magazine",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNNFlNN1RVRlU0dkhveFFQZVFlZWlTaXVUSjNOQ3QxU3J1UFVKRlBNRGtCVTJVUGNycjFvbkZJQ2xSQXBqWVhvYnRRWmVtV1ZUU1hzaHlBUUFVZlNReHFORXdyNzk5a3lUUk9LRzVuY1E1d2FJc0NTUndWQUFrMVdRWWcwT1YzZUVNMkVfR1Bhd0N4ZVZZdXIzVGNCYUp5LWNBYUptU1ZNdmRSaEpxenhlZUMwWHhwR0x0cVZDTzFKZFpwR0FWVmtwWlV0LXVtSWYtQWVmbnVWUWl6RjlaakpNWVFMaDFDSG55OUxVd19LdUVaYnBaV0VDa0FSei1ReXltV19oLUNZdUZ0anAwRGpTRVEtT3cxNGxjNU1iQ2lnRHpmRXVrX2c?oc=5",
+   "date": "Mon, 04 Dec 2023 08:00:00 GMT"
   },
   {
    "studio": "Raynault VFX",
@@ -1094,6 +1160,36 @@
    "date": "Fri, 12 Jun 2015 07:00:00 GMT"
   },
   {
+   "studio": "Game On",
+   "title": "Avis sur la série Master Mind Kidnap Game (2026) - Master Mind - SensCritique",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pX1FheWJXMVFFa05VX2ZOc21yZFZHaHRYUWY0Y1pkSXB6RWNySEx3anYxUG5PclJWRHZBc1l0UmZOZzNjRkxtWXNTNG9XWmt0Q1dwX3FkTFRQelNScFZzdGpWUkxhSnFtQWpkdnFDOXc0djQ?oc=5",
+   "date": "Tue, 15 Dec 2026 20:53:48 GMT"
+  },
+  {
+   "studio": "Game On",
+   "title": "Critique Le Roi du Game : une comédie française pour les sauver toutes ? - Journal du Geek",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWZ5bUpuQVo3RmdwQ0N2QS0zV0p2azJScHN1U1VIUWZmby1Ua3dBaS1wZWV4VVVvMTJURGpBZmROZXZjQjFoYU5COGh6RGdCOUZpNzlCNzk3U2RhUm1hZ1FHMXppeE5TWThicG93cHdDUVpyZmFsa0xTNjE1elE2dFQwV01uSEVQMFpDZTYtVHlEWkRCYTluNXo0bE5VNWxzRG5mMDhnZFpxc0l0?oc=5",
+   "date": "Tue, 20 Oct 2026 07:00:00 GMT"
+  },
+  {
+   "studio": "Game On",
+   "title": "The Game : la fin expliquée du film de David Fincher avec Michael Douglas - Télé-Loisirs",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYlpnaFMwSW0wYm16bXRONDVFdzhTNDBpYVpIb0VVeUZBek0yNWJiaG4yVGlOYWtxREM5YWZubUpRX0kxMTJyOUd2d3MtQkRNRTBpdHF1bDlldjEzanZpVGRqMzljQlh6V2pwVGhoWWtpZTA5NVVZdF9Xb3pmN2lwV0JVNXA5Y0RBSjN4bEhwTEY3ZW5scG9ERC02YjhrSXJ4Y0RNY3B3X3dMWDl6NkdUWnBVb0h6UlVSV1RXRGZBVHNzYUNVa2t2LW1rYnc2WHZmQmhPcUlBWmtLVGdoalhrX2RwVjFVTlQyX2RabUpB?oc=5",
+   "date": "Wed, 28 Oct 2026 07:00:00 GMT"
+  },
+  {
+   "studio": "Game On",
+   "title": "BattleKart, bowling, laser game… On a testé pour vous en avant-première le plus grand complexe de loisirs de Saint-Quentin - L'Aisne nouvelle",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSjRfQUVLcE9IZkRsdzlYRlBOTGtRcmdxZFRSRXp2d2phUFFjVkxXLXN5NHR4ekNqQldhb2tReUwzb1FRWlJ2R1FEY1ZLa0FYd0lfbV9zcHZRakdpS0tVNFB3MkJaV1VWTFkxb1pRYURxelBQQ2tkMG5kTXFoMFoyVmZqTE5OVUNEYUlKOG5HU1NUM3VXdlpudjNvNWx2SlRmQlJtZUJEVzQxRllKdm4xTlN1eUx3bDZlOC1pNXNzeXl4aEw0dWNzcHFNN1VvZWxEYUhJ?oc=5",
+   "date": "Thu, 19 Nov 2026 08:00:00 GMT"
+  },
+  {
+   "studio": "Game On",
+   "title": "Notre test d’Halloween The Game, le Michael Myers Simulator dont rêvaient tous les fans ? - L'Indépendant",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb014N1R3dXRLTFgwaDFKeXJwcUNncy1NbEs5LWlpX2RqX24tQkpocllwVjdEN1YtLVhST3lqTmQ3Ym9yUzlPemI3V1NtVXZFQ3NOdXZOc2JEVThuS3p5MjBDY0NmR0Uyb2daOUtwczJNdC0zc1l3SFhHaUdKU1dnWHdXQ3dud1RTcEN6Mk9uYzNCdUk4alA0YllNWHF0TGtTVm14YkZ6VExFWi1ISnVNR1NORjBUTjA3SGx5OFZlMWRuTmc4czdlSWNyN3JrUWFGc21B?oc=5",
+   "date": "Fri, 04 Sep 2026 07:00:00 GMT"
+  },
+  {
    "studio": "Ubisoft Montréal",
    "title": "Ubisoft supprime 166 postes dans ses studios de Montréal et de Québec - Le Devoir",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWnZYaVI4Y0Vsb0NSZkZhTERXeUprNjNfSXNJRWlhQW1jMnZiMkVyQkZuaXBITzFlNXVGSjlELVQ2ZDlaVENia3huWnZ2MFZ1S1M4OThrVnlnZm5BSWFwV0pmSVI3dzFZeTIzR2RIZWFVdS1rOVV5WEk1elRvenVkSlRic1M2TjFIYnpSemJrWG1yR3VlVXdrZ1lPN2xwMjZpckE?oc=5",
@@ -1122,6 +1218,36 @@
    "title": "«Même si j’aime cette boîte, j’ai mes doutes»: les travailleurs d’Ubisoft inquiets - Le Journal de Montréal",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaWk3emJIMTF4cWhwb1piYjBleFlqQnNCcUh2MndsUXhNUXpIdVczQkRLa2ppa3dtYWlQSUF3STFZS3dfVlJWUmdMcHkzNUFIRzVzNXF6S3NqbHJFcExfQkRTWHhJeDdCQVNtY1dRM01ZclRjTXhuZ3hnSFBsOWxCN0JMMldfVllWeHBiYVNWdXpjUXV3clJZ?oc=5",
    "date": "Thu, 22 Jan 2026 08:00:00 GMT"
+  },
+  {
+   "studio": "Behaviour Interactive",
+   "title": "Après 10 ans, abandonner «Dead by Daylight» est devenu inconcevable pour Behaviour - Le Devoir",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ190T0NxVm9MMWhqWU5DMTYxcC1Vb1dic2txeXZPVFoxblJRdkpYUWp2SVNBRmN2d0RDUUNjUGxOc20tRC1hcDM4UE5GeGxBZEMwZkNsUVJXMWstaVlYRUZfdWdTXzRTNW51V2RVaTRQdWJMelpaNVptYTgwZXVTRXJvbFdsUjBnUmVqV0V6QjktQjUzdVZtTlpCMHlmV2d2VXo4VDdaamYxejN3NlpaZURqWHRTVE10ZU44SzJn?oc=5",
+   "date": "Mon, 15 Jun 2026 07:00:00 GMT"
+  },
+  {
+   "studio": "Behaviour Interactive",
+   "title": "Behaviour Interactive (Dead by Daylight) travaille sur un FPS de science-fiction AAA réaliste - Instant Gaming News",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObTloV3Y0T3RkcXU4bThFTHh1N3d0S2t6eDJZR2tUdXNmMHJjdUIybHE5Si1TZDl6bTltSnVXMy1WWkRlV3pCZURaRC1QaDJyTEU2NjBGM2NiS2cteGNaTGJCWnRRcGpya21OTkN2X0Rac211UTJ0NTlCOGRDdElzTk9TZy0tYjZRY180T01mNGpabkg5d2IxOEUwUVVLeEphaTZwdmZhYlZ1YWNYc0ZmdmhwamlYZVc3Q0lCVzQyTnJoRmhWRm9XeFdaajg4c1BWMThwX0s3MEI?oc=5",
+   "date": "Sun, 04 Oct 2026 07:00:00 GMT"
+  },
+  {
+   "studio": "Behaviour Interactive",
+   "title": "Le studio de jeux vidéo Behaviour Interactif supprime près de 100 postes - Radio-Canada",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUzEzZzhkaWFZaDNYem5DbTg2U3pfMVJjY3p5QjY3TWluT29VWGw0YlhyekdKU0IxVEd5Z2s2YzJCc1dYYzBtNzIxRDBDa1hmQW9VSGdFakxnX1JONGhXbW9JRDBFek80dGF3RWxTcTk0THlwbHR3UVUxTGlmQVI5Q09FcUZkNzFmVVU4Vm02Xzg2VGtTaW4w?oc=5",
+   "date": "Tue, 04 Jun 2024 07:00:00 GMT"
+  },
+  {
+   "studio": "Behaviour Interactive",
+   "title": "« Aller travailler pour d’autres ne m’intéressait pas » - La Presse",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaElJNERkZFNlM3NfWTRCSWl0Q3BjTmhnbnh0RjhVSVFJMzRzNEpTN2hNb21pakY1bC1wenF4QXBsM203Wk5hQjg4MXlKSmtzQXBBb1lQZmJqeHpDMk9qaHNCNWZjZzkyUkxvWXZ0WVJvS3BEVkJWWm5mUklYM0R2cDljU0FQNkZxeU5ja0hRWFB1QUdnUHRZMnNPd2drWkJ3NW9VMXJrVy1kZU1FVXNWNnEwdjFENF81cWpQT0l4SGVxTWF3ODNwWmdn?oc=5",
+   "date": "Mon, 10 Oct 2022 07:00:00 GMT"
+  },
+  {
+   "studio": "Behaviour Interactive",
+   "title": "Exterminauts : Behaviour et Level Infinite révèlent leur shooter coopératif spatial - IGN France",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU3N4TkEyVGc5aU5jOTZsLU1xeHh1N1JDT1lMME9XV0tyUjVxY0pfd1FNMkszaURwbDFOUUo3ZzZZU1NLakxrMFdCRWl2cm9GaE1pRGdXZzl1d09jc3N0blhoUGZWd3VTNWxCdkJvMGlLdnY5ZzVOd2lHNDMxZkNCbjIxdXdwY09vZjIxd1Y1VjRZZGtzY19uTFJqZ3BZSXkwb0hRTV9ZNXNBTWRGYTlJUlBnRHB3eGhGTS1n?oc=5",
+   "date": "Mon, 31 Aug 2026 07:00:00 GMT"
   },
   {
    "studio": "Eidos Montréal",
@@ -1359,15 +1485,15 @@
   },
   {
    "studio": "Ludia",
-   "title": "Ludia | Regarder 230 millions d’années dans le passé pour préparer l’avenir - La Presse",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTktGdTkxWDVGcHFGWl9YWWE3TGlpZjNNTm9lZy1KLU9BRVJOWU5IRnNuUTBWOXlyMDFCSExFNjZGSWtYNmM5WU5iaFd2Vk5RUTFZaVR3Q05Ic0ItVkFmV0YxQXJfcnF1NEEwN3Z3VTJ6TXRBbmUxUW5QbmNMNm5mYmp2T0NmS0VMOC1heWF2QVIyRUUzLWdrRzhiNktoVTg3bE52Wm5QM1F3UmJ5ZUxqXy02Y0stMlQzSVpxbDlTWU00Zk5qOEVvTTlEWTJLUQ?oc=5",
-   "date": "Sat, 05 Jul 2025 07:00:00 GMT"
-  },
-  {
-   "studio": "Ludia",
    "title": "Le jeu Jurassic World Alive et démarrer son auto avec sa voix - Radio-Canada",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOLTAwc2dXa3V4Sjh4MzRyVDB0emxFelpfM3ktOVBRUDRmRDdGSDZoU2phdU1IVVRHWnlqc0d4V3k1ZUE5bnY2aXFKVi1seXBvLU1JZkpmWFplRVh6SmJGeDhtWmFZNEdRTXozNEU0UUUxeG40RVI5TmVKc0N4cnZVVE1VclpzYU1XMDJwbWJISGFaSmcxVXlZSGVnNVU3ek9qLWJpRXlrOW9kSkYwcnJwejl6NVc0NGM4VjV6R0hzak5JOEFabXBzcGJ6d2lTYThYRnZWUjZEWFQ4YzVMdGNSSUZscl81cV83aHNNVlBB?oc=5",
    "date": "Mon, 30 Jul 2018 07:00:00 GMT"
+  },
+  {
+   "studio": "Ludia",
+   "title": "Ludia | Regarder 230 millions d’années dans le passé pour préparer l’avenir - La Presse",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTktGdTkxWDVGcHFGWl9YWWE3TGlpZjNNTm9lZy1KLU9BRVJOWU5IRnNuUTBWOXlyMDFCSExFNjZGSWtYNmM5WU5iaFd2Vk5RUTFZaVR3Q05Ic0ItVkFmV0YxQXJfcnF1NEEwN3Z3VTJ6TXRBbmUxUW5QbmNMNm5mYmp2T0NmS0VMOC1heWF2QVIyRUUzLWdrRzhiNktoVTg3bE52Wm5QM1F3UmJ5ZUxqXy02Y0stMlQzSVpxbDlTWU00Zk5qOEVvTTlEWTJLUQ?oc=5",
+   "date": "Sat, 05 Jul 2025 07:00:00 GMT"
   },
   {
    "studio": "Ubisoft Québec",
